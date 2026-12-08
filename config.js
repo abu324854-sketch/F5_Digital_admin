@@ -23,4 +23,4 @@ window.F5_CONFIG = F5_CONFIG;
   </Step>
 </Steps>
 
-Agar sahifani yangilagach ham kirish formasi chiqmasa yoki kirishda xato bersa, `index.html` kodini tashlang — `config.js` ulanish yo‘li va Supabase auth sozlamalarini tekshirib beraman[cite: 2, 3].
+
