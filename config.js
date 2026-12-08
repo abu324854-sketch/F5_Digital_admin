@@ -1,5 +1,19 @@
-// Supabase loyihangizdan Project URL va anon/public key ni kiriting.
-window.F5_CONFIG = {
-  url: "YOUR_SUPABASE_PROJECT_URL",
-  anonKey: "YOUR_SUPABASE_ANON_KEY"
+// Offline / Demo rejim sozlamasi (Supabase ulanmagan holatda saytni ochish uchun)
+const SUPABASE_URL = "";
+const SUPABASE_ANON_KEY = "";
+
+window.APP_CONFIG = {
+  supabaseUrl: SUPABASE_URL,
+  supabaseAnonKey: SUPABASE_ANON_KEY,
+  offlineMode: true,
+  demoUser: {
+    email: "admin@f5digital.local",
+    role: "admin"
+  }
+};
+
+window.supabaseConfig = {
+  url: SUPABASE_URL,
+  anonKey: SUPABASE_ANON_KEY,
+  isConfigured: false
 };
